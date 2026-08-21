@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ky">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тапшырмалар</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+
+        <a href="index.html" class="logo">
+            Менин Тапшырмаларым
+        </a>
+
+        <nav class="nav">
+            <a href="index.html">Башкы бет</a>
+            <a href="tasks.html">Тапшырмалар</a>
+            <a href="about.html">Биз жөнүндө</a>
+        </nav>
+
+    </header>
+
+    <main class="tasks-page">
+
+        <h1>Менин тапшырмаларым</h1>
+
+        <form id="taskForm" class="task-form">
+
+            <input
+                type="text"
+                id="taskInput"
+                placeholder="Тапшырмаңызды жазыңыз..."
+            >
+
+            <button type="submit">
+                Кошуу
+            </button>
+
+        </form>
+
+        <div class="task-info">
+            <p>Аткарылган: <span id="completedCount">0</span></p>
+            <p>Жалпы: <span id="totalCount">0</span></p>
+        </div>
+
+        <div id="taskList" class="task-list"></div>
+
+    </main>
+
+    <footer class="footer">
+
+        <p>
+            © 2026 Менин Тапшырмаларым
+        </p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
